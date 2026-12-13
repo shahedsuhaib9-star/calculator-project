@@ -98,7 +98,7 @@ function calculateResult() {
     if (!/^[0-9+\-*/().\s]+$/.test(expression)) {
       throw new Error("Invalid expression");
     }
-    const result = Function("use strict"; return (${expression}))();
+    const result = Function('"use strict"; return (' + expression + ')')();
     if (typeof result !== "number" || !isFinite(result)) {
       currentInput = "Error";
     } else {
