@@ -1,0 +1,51 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آلة حاسبة تفاعلية | JavaScript</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="calc-wrapper">
+    <div class="calc-title">آلة حاسبة بلغة JAVASCRIPT</div>
+    <div id="display" class="display">0</div>
+
+    <div class="buttons-grid">
+      <button type="button" class="btn-calc btn-clear" data-action="clear" title="مسح الكل (Escape)">C</button>
+      <button type="button" class="btn-calc btn-clear" data-action="backspace" title="حذف آخر رقم (Backspace)">⌫</button>
+      <button type="button" class="btn-calc btn-op" data-action="percent" title="نسبة مئوية">%</button>
+      <button type="button" class="btn-calc btn-op" data-value="+" title="جمع">+</button>
+
+      <button type="button" class="btn-calc btn-num" data-value="7">7</button>
+      <button type="button" class="btn-calc btn-num" data-value="8">8</button>
+      <button type="button" class="btn-calc btn-num" data-value="9">9</button>
+      <button type="button" class="btn-calc btn-op" data-value="*" title="ضرب">×</button>
+
+      <button type="button" class="btn-calc btn-num" data-value="4">4</button>
+      <button type="button" class="btn-calc btn-num" data-value="5">5</button>
+      <button type="button" class="btn-calc btn-num" data-value="6">6</button>
+      <button type="button" class="btn-calc btn-op" data-value="-" title="طرح">-</button>
+
+      <button type="button" class="btn-calc btn-num" data-value="1">1</button>
+      <button type="button" class="btn-calc btn-num" data-value="2">2</button>
+      <button type="button" class="btn-calc btn-num" data-value="3">3</button>
+      <button type="button" class="btn-calc btn-op" data-value="/" title="قسمة">/</button>
+
+      <button type="button" class="btn-calc btn-num" data-value="0">0</button>
+      <button type="button" class="btn-calc btn-num" data-value=".">.</button>
+      <button type="button" class="btn-calc btn-eq" data-action="equals" title="حساب النتيجة (Enter)">=</button>
+    </div>
+  </main>
+
+  <section class="shortcuts-box">
+    <h3>اختصارات لوحة المفاتيح</h3>
+    <p>
+      استخدم <kbd>0–9</kbd> لإدخال الأرقام، و <kbd>/ * - +</kbd> للعمليات الحسابية، و <kbd>Enter</kbd> أو <kbd>=</kbd> لحساب النتيجة، و <kbd>Escape</kbd> للمسح، و <kbd>Backspace</kbd> لحذف آخر رقم.
+    </p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
